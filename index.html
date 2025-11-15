@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebWorker Study Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Voice Selection Screen -->
+    <div id="voiceSelectionScreen" class="screen active">
+        <div class="container">
+            <h1 class="title">👋 Welcome to Study Assistant!</h1>
+            <p class="subtitle">Choose your preferred voice</p>
+            
+            <div class="voice-options">
+                <button class="voice-btn" id="maleVoice">
+                    <span class="voice-icon">👨</span>
+                    <span>Male Voice</span>
+                </button>
+                <button class="voice-btn" id="femaleVoice">
+                    <span class="voice-icon">👩</span>
+                    <span>Female Voice</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Interface Screen -->
+    <div id="mainScreen" class="screen">
+        <div class="container">
+            <!-- Header -->
+            <header class="header">
+                <h1 class="main-title">🎓 Study Assistant</h1>
+                <button id="aboutBtn" class="about-btn">About</button>
+            </header>
+
+            <!-- Chat Display Area -->
+            <div class="chat-container">
+                <div id="chatMessages" class="chat-messages"></div>
+            </div>
+
+            <!-- Input Area -->
+            <div class="input-area">
+                <button id="listenBtn" class="listen-btn">
+                    <span id="listenIcon">🎤</span>
+                    <span id="listenText">Click to Speak</span>
+                </button>
+                <div id="statusText" class="status-text"></div>
+            </div>
+
+            <!-- Settings -->
+            <div class="settings">
+                <button id="changeVoiceBtn" class="settings-btn">Change Voice</button>
+                <button id="clearChatBtn" class="settings-btn">Clear Chat</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Modal -->
+    <div id="aboutModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>About Study Assistant</h2>
+            <p>This educational web application is designed to help students learn through interactive voice conversations.</p>
+            <p><strong>Built by:</strong> WebWorker Company</p>
+            <p><strong>Developer:</strong> #Varunnan Elangovan</p>
+            <p>Ask me any question about your subjects, and I'll explain it to you in a friendly way!</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
